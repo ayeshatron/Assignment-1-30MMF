@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- setting viewport so it looks right on mobiles and stuff -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello, you.</title>
+    <!-- linking my css styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- bringing in the fonts i want to use -->
+    <link href="https://fonts.googleapis.com/css2?family=Literata:wght@500;700&family=Crimson+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- this is the fixed menu bar on top -->
+    <div class="button-container">
+        <!-- home button scrolls me to the top -->
+        <button id="home-btn">HOME</button>
+        <!-- jumps down to different sections -->
+        <button><a href="#entity">ENTITY</a></button>
+        <button><a href="#making">MAKING</a></button>
+        <button><a href="#campus">CAMPUS MAP</a></button>
+        <button><a href="#discussion">DISCUSSION</a></button>
+    </div>
+
+    <!-- this is the big greeting area on the homepage -->
+    <div class="hero">
+        <br>
+        <h6 class="tagline">i've been watching you.</h6>
+        <h1>hello, you.</h1>
+        <h6 class="tagline">you never noticed, but i’ve always been here.</h6>
+        <br>
+    </div>
+
+    <!-- a section about the entity with video and description -->
+    <section id="entity">
+        <br>
+        <br>
+        <h2 class="anchor-fix">the entity</h2>
+        <div class="entity-description">
+            <!-- embedding my video for people to watch -->
+            <div class="entity-video">
+                <iframe src="https://drive.google.com/file/d/1o7C_CBA9HJog5ePOjURH0USDuMVT4WZQ/preview"
+                 width="747" height="421" allow="autoplay" style="border:none;"></iframe>
+            </div>
+            <!-- creepy storytelling text about the entity -->
+            <p style="font-size: 20px;">
+                i slip between the empty spaces. i am the flicker in the glass, the creak in the floorboard, the cold iron of a lamppost as you pass beneath the broken light. you never see me, not really, but you feel me—don’t you? an ache on the back of your neck, a shudder in your shadow. i haunt the wood and stone and metal bones of this place, never warm, never alive. i watch you through the rain-streaked windows, through the forgotten eyes of statues and the hollow echo of the halls. i want to know every inch of you—how you breathe when no one is near, how your hands tremble when you lock the door. i cannot be flesh, never skin and heartbeat, but i am always there, waiting in the quiet cracks of your days, following you from desk to doorway, from dusk to dawn. i am patient. i am always watching. and i am so very, very close.
+            </p>
+        </div>
+    </section>
+
+    <!-- section describing how i put everything together -->
+    <section id="making">
+        <br><br>
+        <h2 class="anchor-fix">making of</h2>
+        <div class="making-grid">
+            <!-- each box is a different part of the process -->
+            <div>
+                <h3>brainstorming process</h3>
+                <p>collaged inspirations from thrillers, stalker fiction, and campus legends. mapped the entity’s “jump” path through locations.</p>
+            </div>
+            <div>
+                <h3>script process</h3>
+                <p>wrote internal monologues, blending adoration, envy, and darkness. every campus object is a possible witness.</p>
+            </div>
+            <div>
+                <h3>casting process</h3>
+                <p>our lone main actor plays “the watched.” cameos: backpacks left behind, a flickering lamp, a shifting shadow.</p>
+            </div>
+            <div>
+                <h3>bloopers</h3>
+                <p>filming late at night led to real chills. lights going out, doors creaking, spontaneous laughter under pressure.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- the campus map section with zoom on hover -->
+    <section id="campus">
+        <h2>campus map</h2>
+        <!-- container so popup zoom can be positioned right -->
+        <div class="campus-map-container" style="position:relative; display:inline-block;">
+            <!-- normal image of the campus -->
+            <img src="media/campus map.jpg" alt="Campus Map" id="campus-map-img" class="campus-map-img" />
+            <!-- hidden bigger zoom image shown on hover -->
+            <div id="map-zoom-popup" class="map-zoom-popup" style="display:none;">
+                <img src="media/campus map.jpg" alt="Campus Map Zoom" class="map-zoom-img" />
+            </div>
+        </div>
+    </section>
+
+    <!-- discussion area where people can type and submit thoughts -->
+    <section id="discussion">
+        <br><br>
+        <h2 class="anchor-fix">discussion</h2>
+        <div class="discussion-box">
+            <p style="font-size: 20px;">tell me who you think i am.</p>
+            <input type="text" id="identity-input" placeholder="type your theory here...">
+            <button id="submit-identity">submit</button>
+            <!-- where submitted comments will show up -->
+            <div id="identity-answers"></div>
+            <br><br>
+        </div>
+    </section>
+
+    <!-- loading the js file that makes everything interactive -->
+    <script src="script.js"></script>
+</body>
+</html>
